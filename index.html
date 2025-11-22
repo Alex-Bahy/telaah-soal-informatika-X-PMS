@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Telaah Soal Ujian Sekolah - Informatika Kelas X PMS</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 20px;
+            background-color: #f0f2f5;
+        }
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #007bff;
+            text-align: center;
+            border-bottom: 4px solid #007bff;
+            padding-bottom: 12px;
+            margin-bottom: 30px;
+            font-size: 24px;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-top: 30px;
+            padding-left: 10px;
+            border-left: 5px solid #007bff;
+            font-size: 1.5em;
+        }
+        .card {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            border: 1px solid #e0e0e0;
+        }
+        .header-section {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px dashed #ccc;
+        }
+        .header-section h3 {
+            margin: 0;
+            font-size: 1.3em;
+            color: #007bff;
+        }
+        .tag {
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-weight: bold;
+            font-size: 0.85em;
+            color: white;
+            text-transform: uppercase;
+        }
+        .tag-kritis { background-color: #e74c3c; }
+        .tag-mayor { background-color: #f39c12; }
+        .tag-minor { background-color: #3498db; }
+        .tag-ok { background-color: #2ecc71; }
+
+        .detail-section {
+            display: flex;
+            gap: 20px;
+            margin-top: 15px;
+        }
+        .detail-box {
+            flex: 1;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .issue {
+            background-color: #fff8f8;
+            border: 1px solid #e74c3c;
+            color: #e74c3c;
+        }
+        .solution {
+            background-color: #f7fff7;
+            border: 1px solid #2ecc71;
+            color: #2c3e50;
+        }
+        .detail-box strong {
+            display: block;
+            margin-bottom: 8px;
+            color: #2c3e50;
+        }
+        .code-block {
+            background-color: #f7f9fc;
+            padding: 8px;
+            border-radius: 4px;
+            border-left: 3px solid #007bff;
+            font-family: monospace;
+            font-size: 0.9em;
+            white-space: pre-wrap;
+        }
+        .icon {
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1><span class="icon">💻</span> LAPORAN TELAAH BUTIR SOAL UJIAN SEKOLAH</h1>
+    <p style="text-align: center; color: #555;">Mata Pelajaran: INFORMATIKA (Kelas X PMS)</p>
+
+    <h2>I. Pilihan Ganda (PG) - Rekomendasi Perbaikan</h2>
+
+    <div class="card">
+        <div class="header-section">
+            <h3>Soal PG No. 2: Pembersihan Keyboard</h3>
+            <span class="tag tag-minor">PERBAIKAN MINOR (Bahasa/Typo)</span>
+        </div>
+        
+        <div class="detail-section">
+            <div class="detail-box issue">
+                <strong><span class="icon">🛑</span> Masalah (Kriteria C. Bahasa/Budaya)</strong>
+                <p>Terdapat kesalahan penulisan (typo) pada istilah teknis di pokok soal:</p>
+                <p class="code-block">...membersihkan debu pada keybord dan area yang sulit dijangkau...</p>
+            </div>
+            <div class="detail-box solution">
+                <strong><span class="icon">✅</span> Solusi: Koreksi Ejaan Baku</strong>
+                <p>Koreksi penulisan sesuai ejaan Bahasa Inggris/teknis yang benar.</p>
+                
+                <strong><span class="icon">✍️</span> Revisi Pokok Soal:</strong>
+                <p class="code-block">Peralatan yang paling efektif untuk digunakan dalam membersihkan debu pada keyboard dan area yang sulit dijangkau di meja kerja adalah .....</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="header-section">
+            <h3>Soal PG No. 3: Identifikasi Bahaya K3</h3>
+            <span class="tag tag-mayor">PERBAIKAN MAYOR (Konstruksi & Materi)</span>
+        </div>
+        
+        <div class="detail-section">
+            <div class="detail-box issue">
+                <strong><span class="icon">❌</span> Masalah (Kriteria A & B)</strong>
+                <p>Pokok soal menanyakan identifikasi 3 bahaya, dan opsi jawaban A-E berisi kelompok 3 bahaya.</p>
+                <p>Pelanggaran: Soal PG harus menguji satu konsep tunggal. Pengujian kelompok 3 item dalam 5 opsi membuat distraktor tidak homogen (Kriteria A.2) dan menurunkan efektivitas soal.</p>
+            </div>
+            <div class="detail-box solution">
+                <strong><span class="icon">🔄</span> Solusi: Ubah Fokus Menjadi Konsep Tunggal</strong>
+                <p>Rumuskan ulang soal agar menanyakan identifikasi jenis bahaya, sumber bahaya, atau satu contoh bahaya spesifik, bukan daftar.</p>
+                
+                <strong>Rekomendasi Revisi (Contoh):</strong>
+                <p class="code-block">"Bahaya yang ditimbulkan oleh pencahayaan ruangan yang terlalu terang atau terlalu redup dikategorikan sebagai bahaya..."</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card" style="background: #e6f7ff;">
+        <div class="header-section">
+            <h3>Soal PG No. 1, 4-20</h3>
+            <span class="tag tag-ok">STATUS OK (Tidak Ada Perbaikan Mayor/Kritis)</span>
+        </div>
+        <p>Semua butir soal Pilihan Ganda lainnya (No. 1, 4 hingga 20) telah memenuhi semua kriteria: Materi sesuai, konstruksi soal jelas, dan bahasa komunikatif.</p>
+    </div>
+
+    <h2>II. Essay (Uraian) - Rekomendasi Perbaikan</h2>
+
+    <div class="card">
+        <div class="header-section">
+            <h3>Semua Soal Essay (No. 1, 2, & 3)</h3>
+            <span class="tag tag-kritis">PERBAIKAN KRITIS (KONSTRUKSI)</span>
+        </div>
+        
+        <div class="detail-section">
+            <div class="detail-box issue">
+                <strong><span class="icon">❌</span> Masalah Fatal (Kriteria Konstruksi Uraian)</strong>
+                <p>Soal Essay menuntut jawaban terurai (Uraikan minimal 3, Analisis peran, Identifikasi dua bahaya). Kriteria Konstruksi Uraian wajib dipenuhi:</p>
+                <p class="code-block">"Ada pedoman penskoran tabel, gambar, grafik, peta atau sejenisnya disajikan jelas dan terbaca."</p>
+                <p>Dampak: Karena Pedoman Penskoran (Rubrik) tidak disertakan dalam kisi-kisi, penilaian akan sangat subjektif, melanggar validitas dan reliabilitas hasil ujian.</p>
+            </div>
+            <div class="detail-box solution">
+                <strong><span class="icon">🛠️</span> Solusi: Wajib Buat Rubrik Detail</strong>
+                <p>Buat rubrik penskoran yang jelas untuk setiap soal. Contohnya, skor 5 hanya diberikan jika siswa memenuhi 3 kriteria jawaban yang diharapkan (poin, kedalaman, dan keterkaitan dengan sikap).</p>
+                
+                <strong>Rekomendasi Tindakan:</strong>
+                <p class="code-block">Sertakan rubrik rinci di akhir kisi-kisi untuk memastikan keseragaman penilaian oleh semua guru korektor.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="header-section">
+            <h3>Soal Essay No. 2 & 3: Isu Bahasa</h3>
+            <span class="tag tag-minor">PERBAIKAN MINOR (Bahasa)</span>
+        </div>
+        
+        <div class="detail-section">
+            <div class="detail-box issue">
+                <strong><span class="icon">⚠️</span> Masalah: Ejaan, Spasi, dan Kapitalisasi</strong>
+                <p>1. Soal 2: Penulisan aplikasi dan spasi: microsoft excel (Kapitalisasi salah) dan sehari- hari (Spasi salah).</p>
+                <p>2. Soal 3: Istilah profesi yang tidak baku/konsisten: staff administration pemasaran.</p>
+            </div>
+            <div class="detail-box solution">
+                <strong><span class="icon">✍️</span> Solusi: Koreksi PUEBI dan Konsistensi Istilah</strong>
+                
+                <strong>Revisi No. 2:</strong>
+                <p class="code-block">...aplikasi spreadsheet seperti Microsoft Excel atau Google Sheets dapat membantu... dalam tugas sehari-hari?</p>
+                
+                <strong>Revisi No. 3:</strong>
+                <p class="code-block">Area printer adalah zona yang sering dilalui staf administrasi pemasaran...</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
